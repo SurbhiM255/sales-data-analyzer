@@ -1,0 +1,11 @@
+OrderID,City,Product,Category,Quantity,Price,Total_Revenue
+101,Nagpur,Laptop,Electronics,2,55000,110000
+102,Pune,Mouse,Electronics,5,800,4000
+103,Mumbai,Office Chair,Furniture,3,7500,22500
+104,Nagpur,Keyboard,Electronics,4,1500,6000
+105,Bengaluru,Standing Desk,Furniture,1,18000,18000
+106,Pune,Laptop,Electronics,1,55000,55000
+107,Mumbai,Monitor,Electronics,2,14000,28000
+108,Nagpur,Office Chair,Furniture,2,7500,15000
+109,Bengaluru,Mouse,Electronics,10,800,8000
+110,Pune,Monitor,Electronics,3,14000,42000
